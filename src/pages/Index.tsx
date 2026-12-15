@@ -1,3 +1,4 @@
+import "../home-spacing.css";
 import { useEffect } from "react";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
@@ -18,7 +19,7 @@ import CTASection from "@/components/CTASection";
 const Index = () => {
 
   return (
-    <div className="min-h-screen bg-background text-foreground">
+    <div className="home-page min-h-screen bg-background text-foreground">
       <SEOHead
         title={homeSeoData.title}
         description={homeSeoData.description}
