@@ -102,7 +102,7 @@ const TrustAnchorSection = () => {
   const isInView = useInView(ref, { once: true, margin: "-50px" });
 
   return (
-    <section ref={ref} className="section-border py-10 lg:py-16 bg-white relative overflow-hidden">
+    <section data-home-section="TrustAnchorSection" ref={ref} className="section-border py-10 lg:py-16 bg-white relative overflow-hidden">
 
       <div className="container mx-auto px-6 lg:px-12 relative z-10">
         <motion.div variants={containerVariants} initial="hidden" whileInView="visible" viewport={{ once: true, margin: "-50px" }}>
