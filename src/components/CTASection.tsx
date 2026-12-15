@@ -7,7 +7,7 @@ import ctaImg from "@/assets/cta.png";
 
 const CTASection = () => {
   return (
-    <section id="contact" className="py-10 lg:py-16 bg-white relative overflow-hidden">
+    <section data-home-section="CTASection" id="contact" className="py-10 lg:py-16 bg-white relative overflow-hidden">
       <div className="container mx-auto px-4 sm:px-6 lg:px-12 relative z-10">
         <motion.div
           variants={containerVariants}
