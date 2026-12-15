@@ -15,7 +15,7 @@ const nodes = [
 const OrbitSection = () => {
   const { openConsultationModal } = useConsultationModal();
   return (
-    <section className="relative pt-20 pb-12 lg:pt-28 lg:pb-12 overflow-hidden bg-[#f8faff]">
+    <section data-home-section="OrbitSection" className="relative pt-20 pb-12 lg:pt-28 lg:pb-12 overflow-hidden bg-[#f8faff]">
       {/* Background decoration for the right text side (wave dots pattern representation) */}
       <div className="absolute right-0 top-0 bottom-0 w-1/3 opacity-30 pointer-events-none hidden lg:block"
         style={{
