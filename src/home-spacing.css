@@ -1,0 +1,15 @@
+/* Consistent spacing for the homepage and shared site footer. */
+.home-page section { scroll-margin-top: 96px; }
+.home-page .container { min-width: 0; }
+.home-page section:not(:first-of-type) { box-sizing: border-box; }
+.home-page section#about-us { padding-block: clamp(48px, 6vw, 96px); }
+.home-page section#about-us > .container { width: 100%; }
+.home-page #about-us .grid { row-gap: clamp(24px, 4vw, 56px); }
+.home-page footer > div { box-sizing: border-box; }
+.home-page footer address { line-height: 1.6; }
+.home-page footer a { overflow-wrap: anywhere; }
+@media (max-width: 767px) {
+  .home-page section#about-us { padding-block: 40px; }
+  .home-page #about-us .grid { gap: 24px; }
+  .home-page footer .grid { column-gap: 20px; row-gap: 28px; }
+}
