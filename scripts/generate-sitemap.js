@@ -2,7 +2,6 @@ import fs from 'fs';
 import path from 'path';
 
 const BASE_URL = 'https://www.cybaemtech.com';
-const lastmod = new Date().toISOString().split('T')[0];
 
 const pages = [
   // Core Main Pages
@@ -277,9 +276,6 @@ async function generateSitemaps() {
   for (const page of pages) {
     xml += '  <url>\n';
     xml += `    <loc>${BASE_URL}${page.path}</loc>\n`;
-    xml += `    <lastmod>${lastmod}</lastmod>\n`;
-    xml += `    <changefreq>${page.changefreq}</changefreq>\n`;
-    xml += `    <priority>${page.priority}</priority>\n`;
     xml += '  </url>\n';
   }
 
@@ -287,9 +283,6 @@ async function generateSitemaps() {
     const escapedLeader = escapeXml(leader);
     xml += '  <url>\n';
     xml += `    <loc>${BASE_URL}/leadership/${escapedLeader}</loc>\n`;
-    xml += `    <lastmod>${lastmod}</lastmod>\n`;
-    xml += `    <changefreq>monthly</changefreq>\n`;
-    xml += `    <priority>0.6</priority>\n`;
     xml += '  </url>\n';
   }
 
@@ -297,9 +290,6 @@ async function generateSitemaps() {
     const escapedSlug = escapeXml(blog.slug);
     xml += '  <url>\n';
     xml += `    <loc>${BASE_URL}/blog/${escapedSlug}</loc>\n`;
-    xml += `    <lastmod>${lastmod}</lastmod>\n`;
-    xml += `    <changefreq>weekly</changefreq>\n`;
-    xml += `    <priority>0.6</priority>\n`;
     xml += '  </url>\n';
   }
 
@@ -313,18 +303,12 @@ async function generateSitemaps() {
   for (const page of pages) {
     pagesXml += '  <url>\n';
     pagesXml += `    <loc>${BASE_URL}${page.path}</loc>\n`;
-    pagesXml += `    <lastmod>${lastmod}</lastmod>\n`;
-    pagesXml += `    <changefreq>${page.changefreq}</changefreq>\n`;
-    pagesXml += `    <priority>${page.priority}</priority>\n`;
     pagesXml += '  </url>\n';
   }
   for (const leader of leaders) {
     const escapedLeader = escapeXml(leader);
     pagesXml += '  <url>\n';
     pagesXml += `    <loc>${BASE_URL}/leadership/${escapedLeader}</loc>\n`;
-    pagesXml += `    <lastmod>${lastmod}</lastmod>\n`;
-    pagesXml += `    <changefreq>monthly</changefreq>\n`;
-    pagesXml += `    <priority>0.6</priority>\n`;
     pagesXml += '  </url>\n';
   }
   pagesXml += '</urlset>\n';
@@ -336,17 +320,11 @@ async function generateSitemaps() {
   blogXml += '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n';
   blogXml += '  <url>\n';
   blogXml += `    <loc>${BASE_URL}/blog</loc>\n`;
-  blogXml += `    <lastmod>${lastmod}</lastmod>\n`;
-  blogXml += `    <changefreq>weekly</changefreq>\n`;
-  blogXml += `    <priority>0.8</priority>\n`;
   blogXml += '  </url>\n';
   for (const blog of blogs) {
     const escapedSlug = escapeXml(blog.slug);
     blogXml += '  <url>\n';
     blogXml += `    <loc>${BASE_URL}/blog/${escapedSlug}</loc>\n`;
-    blogXml += `    <lastmod>${lastmod}</lastmod>\n`;
-    blogXml += `    <changefreq>weekly</changefreq>\n`;
-    blogXml += `    <priority>0.6</priority>\n`;
     blogXml += '  </url>\n';
   }
   blogXml += '</urlset>\n';
