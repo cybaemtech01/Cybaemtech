@@ -50,7 +50,6 @@ const routeMeta: Record<string, RouteMeta> = {
   "/life-at-cybaemtech": lifeAtCybaemtechSeoData,
   "/blog": blogSeoData,
   "/software-platforms/web-systems": webSystemsSeoData,
-  "/solutions/it-staff-augmentation": itAugmentationSeoData,
   "/software-platforms/enterprise-software": enterpriseSoftwareSeoData,
   "/cloud-security/it-infrastructure-services": itInfrastructureServicesSeoData,
   "/cloud-security/cloud-solutions": cloudSolutionsSeoData,
