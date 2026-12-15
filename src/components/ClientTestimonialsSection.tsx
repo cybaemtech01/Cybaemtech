@@ -64,7 +64,7 @@ const ClientTestimonialsSection = () => {
   const current = testimonials[activeIndex];
 
   return (
-    <section className="py-20 lg:py-28 bg-[#fafcff] relative overflow-hidden">
+    <section data-home-section="ClientTestimonialsSection" className="py-20 lg:py-28 bg-[#fafcff] relative overflow-hidden">
       {/* Subtle ambient background glow */}
       <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[700px] h-[450px] bg-blue-50/50 rounded-full blur-3xl pointer-events-none" />
 
