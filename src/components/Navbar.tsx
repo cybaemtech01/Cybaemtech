@@ -61,7 +61,7 @@ export const industriesDropdownItems = [
   {
     title: "Logistics & Supply Chain",
     desc: "Fleet tracking, warehousing & freight.",
-    href: "/industries/logistics-supply-chain-technology-solutions",
+    href: "/industries/transportation-logistics-technology-solutions",
     icon: Truck,
   },
   {
