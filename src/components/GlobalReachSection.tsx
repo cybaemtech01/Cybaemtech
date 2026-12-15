@@ -43,7 +43,7 @@ const GlobalReachSection = () => {
   const activeColor = BLINK_COLORS[activeColorIndex];
 
   return (
-    <section className="bg-[#F8FAFC] py-6 lg:py-8 overflow-hidden">
+    <section data-home-section="GlobalReachSection" className="bg-[#F8FAFC] py-6 lg:py-8 overflow-hidden">
       <div className="container mx-auto px-4 sm:px-6 lg:px-12">
         <motion.div variants={containerVariants} initial="hidden" whileInView="visible" viewport={{ once: true, margin: "-100px" }}>
           
