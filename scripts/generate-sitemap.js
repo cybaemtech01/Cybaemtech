@@ -28,7 +28,6 @@ const pages = [
   { path: '/software-platforms/enterprise-software', changefreq: 'monthly', priority: '0.9' },
   { path: '/software-platforms/mobile-app-development', changefreq: 'monthly', priority: '0.9' },
   { path: '/software-platforms/web-systems', changefreq: 'monthly', priority: '0.9' },
-  { path: '/solutions/it-staff-augmentation', changefreq: 'monthly', priority: '0.9' },
 
   // Solutions: Growth & Revenue Pillar & Services
   { path: '/digital-growth', changefreq: 'monthly', priority: '0.9' },
@@ -38,7 +37,7 @@ const pages = [
 
   // Industry Technology Solutions (8 specialized industries)
   { path: '/industries/healthcare-technology-solutions', changefreq: 'monthly', priority: '0.9' },
-  { path: '/industries/logistics-supply-chain-technology-solutions', changefreq: 'monthly', priority: '0.9' },
+  { path: '/industries/transportation-logistics-technology-solutions', changefreq: 'monthly', priority: '0.9' },
   { path: '/industries/financial-services-technology-solutions', changefreq: 'monthly', priority: '0.9' },
   { path: '/industries/retail-ecommerce-technology-solutions', changefreq: 'monthly', priority: '0.9' },
   { path: '/industries/education-technology-solutions', changefreq: 'monthly', priority: '0.9' },
@@ -56,7 +55,6 @@ const pages = [
 
   // Products
   { path: '/product', changefreq: 'monthly', priority: '0.8' },
-  { path: '/product/crm', changefreq: 'monthly', priority: '0.8' },
 
   // Legal & Compliance
   { path: '/privacy-policy', changefreq: 'yearly', priority: '0.3' },
