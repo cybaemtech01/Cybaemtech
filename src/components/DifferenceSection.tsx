@@ -70,7 +70,7 @@ const DifferenceSection = () => {
             scrollTrigger: {
               trigger: section,
               start: "top top",
-              end: "+=1100",
+              end: "+=650",
               pin: true,
               pinSpacing: true,
               scrub: 1.5,
@@ -122,7 +122,7 @@ const DifferenceSection = () => {
   }, []);
 
   return (
-    <section
+    <section data-home-section="DifferenceSection"
       id="approach"
       ref={sectionRef}
       className="relative w-full min-h-screen lg:h-screen overflow-hidden bg-gradient-to-b from-[#f8faff] via-[#ffffff] to-[#f4f8ff] border-b border-slate-100 flex items-center py-16 lg:py-0 lg:pt-[92px]"
