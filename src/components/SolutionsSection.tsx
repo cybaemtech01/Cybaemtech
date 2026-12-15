@@ -213,7 +213,7 @@ const SolutionsSection = () => {
             scrollTrigger: {
               trigger: section,
               start: "top top",
-              end: "+=2600",
+              end: "+=1100",
               pin: true,
               pinSpacing: true,
               scrub: 1.5,
@@ -403,7 +403,7 @@ const SolutionsSection = () => {
   }, []);
 
   return (
-    <section
+    <section data-home-section="SolutionsSection"
       ref={sectionRef}
       id="solutions"
       className="relative lg:min-h-screen pt-6 pb-12 sm:pt-10 sm:pb-16 lg:py-24 bg-white overflow-hidden border-t border-b border-slate-100 flex flex-col justify-start lg:justify-center"
