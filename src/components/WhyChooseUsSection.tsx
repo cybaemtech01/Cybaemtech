@@ -82,7 +82,7 @@ const WhyChooseUsSection = () => {
   const { openConsultationModal } = useConsultationModal();
 
   return (
-    <section id="why-choose-us" className="py-16 lg:py-24 bg-white relative overflow-hidden">
+    <section data-home-section="WhyChooseUsSection" id="why-choose-us" className="py-16 lg:py-24 bg-white relative overflow-hidden">
       {/* Soft background blue aura glow */}
       <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[850px] h-[520px] bg-blue-50/40 rounded-full blur-3xl pointer-events-none" />
 
