@@ -152,7 +152,7 @@ export default function IndustriesSection() {
   };
 
   return (
-    <section
+    <section data-home-section="IndustriesSection"
       id="industries"
       className="relative py-16 sm:py-20 lg:py-22 bg-white overflow-hidden border-t border-b border-slate-100"
     >
