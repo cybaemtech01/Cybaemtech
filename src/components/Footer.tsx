@@ -1,3 +1,5 @@
+import { useContext } from "react";
+import { PageLayoutContext } from "@/context/SiteLayoutContext";
 import { Link } from "react-router-dom";
 import { MapPin, Mail, Phone, Linkedin, Twitter, Youtube, Instagram, Facebook } from "lucide-react";
 import cybaemLogo from "@/assets/cybaem-logo.png";
@@ -359,4 +361,11 @@ const Footer = ({ variant = "default" }: FooterProps) => {
   );
 };
 
-export default Footer;
+// Avoid duplicate layout elements when rendered inside the site router.
+const FooterForPage = (props: FooterProps) => {
+  const sharedLayout = useContext(PageLayoutContext);
+  return sharedLayout ? null : <Footer {...props} />;
+};
+
+export { Footer };
+export default FooterForPage;
