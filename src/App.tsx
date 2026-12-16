@@ -1,3 +1,6 @@
+import Navbar from "@/components/Navbar";
+import Footer from "@/components/Footer";
+import { PageLayoutContext } from "@/context/SiteLayoutContext";
 import { Toaster } from "@/components/ui/toaster";
 import { Toaster as Sonner } from "@/components/ui/sonner";
 import { TooltipProvider } from "@/components/ui/tooltip";
@@ -150,6 +153,8 @@ const App = () => (
             <SkipToContent />
             <ScrollToTop />
             <Suspense fallback={null}><CookieConsentBanner /></Suspense>
+            <Navbar />
+            <PageLayoutContext.Provider value={true}>
             <Suspense fallback={<div className="min-h-screen bg-background" />}>
               <Routes>
                 <Route path="/" element={<Index />} />
@@ -292,6 +297,8 @@ const App = () => (
                 <Route path="*" element={<NotFound />} />
               </Routes>
             </Suspense>
+            </PageLayoutContext.Provider>
+            <Footer />
           </BrowserRouter>
         </ConsultationModalProvider>
       </TooltipProvider>
