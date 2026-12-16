@@ -1,3 +1,5 @@
+import { useContext } from "react";
+import { PageLayoutContext } from "@/context/SiteLayoutContext";
 import { useState, useEffect, useRef, useCallback } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import {
@@ -829,4 +831,11 @@ export const MagneticButton = ({ children }: { children: React.ReactNode }) => {
   );
 };
 
-export default Navbar;
+// Avoid duplicate layout elements when rendered inside the site router.
+const NavbarForPage = () => {
+  const sharedLayout = useContext(PageLayoutContext);
+  return sharedLayout ? null : <Navbar />;
+};
+
+export { Navbar };
+export default NavbarForPage;
